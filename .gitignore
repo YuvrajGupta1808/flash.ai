@@ -1,0 +1,81 @@
+# Build directories and artifacts
+bot/.build/
+bot/dist/
+**/build/
+**/dist/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+.Python
+env/
+venv/
+.venv/
+server/.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.mypy_cache
+.pytest_cache
+.hypothesis
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+server/app/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+monitor.log
+bot/monitor.log
+
+# Temporary files
+*.tmp
+*.temp
+*.raw
+chunk.raw
+response.raw
+server/app/chunk.raw
+server/app/response.raw
+
+# Lock files
+uv.lock
+server/uv.lock
+
+# Compiled object files
+*.o
+*.obj
+*.a
+*.lib
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
